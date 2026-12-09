@@ -1,0 +1,5 @@
+csearch_load
+csearch_query
+results/
+*.sock
+*.pid

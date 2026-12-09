@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+: "${CSEARCH_INDEX_DIR:=${SEARCHBENCH_DATA_DIR:?}/csearch_idx}"
+python3 -c 'import os, sys; d=sys.argv[1]; print(sum(os.path.getsize(os.path.join(d,f)) for f in os.listdir(d) if os.path.isfile(os.path.join(d,f))))' "$CSEARCH_INDEX_DIR"

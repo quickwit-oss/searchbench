@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+: "${CSEARCH_INDEX_DIR:=${SEARCHBENCH_DATA_DIR:?}/csearch_idx}"
+: "${SEARCHBENCH_PYTHON:=python3}"
+./stop >/dev/null 2>&1 || true
+rm -rf "$CSEARCH_INDEX_DIR"
+mkdir -p "$CSEARCH_INDEX_DIR"
+"$SEARCHBENCH_PYTHON" ./stream_parquet.py "$SEARCHBENCH_DATA_DIR" "$CSEARCH_INDEX_DIR/cold.bin" \
+    | ./csearch_load "$CSEARCH_INDEX_DIR"
+./start

@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+: "${CSEARCH_INDEX_DIR:=${SEARCHBENCH_DATA_DIR:?}/csearch_idx}"
+: "${CSEARCH_SOCK:=/tmp/csearch-$(id -u).sock}"
+: "${CSEARCH_MODE:=daemon}"
+if [[ "$CSEARCH_MODE" == "daemon" ]] && [[ -S "$CSEARCH_SOCK" ]]; then
+    exec ./csearch_query --client "$CSEARCH_SOCK"
+else
+    exec ./csearch_query "$CSEARCH_INDEX_DIR"
+fi

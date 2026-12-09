@@ -69,3 +69,7 @@ frontend/results.json.??????
 clickhouse-pr9/clickhouse_data/
 _site/
 /frontend/node_modules
+.data/
+csearch/csearch_load
+csearch/csearch_query
+csearch/results/
