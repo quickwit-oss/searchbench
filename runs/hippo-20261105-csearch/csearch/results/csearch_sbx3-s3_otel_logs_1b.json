@@ -1,0 +1,1036 @@
+{
+  "system": "csearch (sbx3-s3)",
+  "version": "SBX3 (pure C, libzstd + libcurl SigV4 32-way Range-GET, CSEARCH_STRICT_S3=1)",
+  "os": "Ubuntu 24.04.5 LTS",
+  "date": "2026-12-09",
+  "dataset": "otel_logs_1b",
+  "build": "sbx3-s3",
+  "tags": [
+    "C",
+    "Bespoke",
+    "Template Cube",
+    "Trigram"
+  ],
+  "load_time": 3129.073,
+  "data_size": 39382156805,
+  "storage_units": {
+    "count": 7,
+    "unit": "files"
+  },
+  "result": [
+    [
+      0.142594,
+      0.02359,
+      0.02359
+    ],
+    [
+      0.279326,
+      0.054963,
+      0.054963
+    ],
+    [
+      0.092577,
+      0.023918,
+      0.023918
+    ],
+    [
+      0.175409,
+      0.064617,
+      0.064617
+    ],
+    [
+      0.159355,
+      0.062271,
+      0.062271
+    ],
+    [
+      0.098793,
+      0.02399,
+      0.02399
+    ],
+    [
+      0.155289,
+      0.049957,
+      0.049957
+    ],
+    [
+      0.289796,
+      0.149017,
+      0.149017
+    ],
+    [
+      0.156245,
+      0.069037,
+      0.069037
+    ],
+    [
+      0.087396,
+      0.025998,
+      0.025998
+    ],
+    [
+      0.102376,
+      0.028952,
+      0.028952
+    ],
+    [
+      0.273392,
+      0.077195,
+      0.077195
+    ],
+    [
+      0.089212,
+      0.02099,
+      0.02099
+    ],
+    [
+      0.158207,
+      0.046049,
+      0.046049
+    ],
+    [
+      0.146072,
+      0.04531,
+      0.04531
+    ],
+    [
+      0.214561,
+      0.082142,
+      0.082142
+    ],
+    [
+      0.252853,
+      0.098637,
+      0.098637
+    ],
+    [
+      0.342011,
+      0.113062,
+      0.113062
+    ],
+    [
+      0.355967,
+      0.124079,
+      0.124079
+    ],
+    [
+      0.29367,
+      0.102987,
+      0.102987
+    ],
+    [
+      0.184215,
+      0.08401,
+      0.08401
+    ],
+    [
+      0.347445,
+      0.142046,
+      0.142046
+    ],
+    [
+      2.845939,
+      2.008596,
+      2.008596
+    ],
+    [
+      4.370211,
+      3.294838,
+      3.294838
+    ],
+    [
+      0.335034,
+      0.102849,
+      0.102849
+    ],
+    [
+      0.72552,
+      0.153308,
+      0.153308
+    ],
+    [
+      0.447504,
+      0.140418,
+      0.140418
+    ],
+    [
+      0.156392,
+      0.046939,
+      0.046939
+    ],
+    [
+      0.152489,
+      0.045242,
+      0.045242
+    ],
+    [
+      0.080858,
+      0.019455,
+      0.019455
+    ],
+    [
+      0.085745,
+      0.022025,
+      0.022025
+    ],
+    [
+      0.276604,
+      0.133,
+      0.133
+    ],
+    [
+      0.151863,
+      0.057292,
+      0.057292
+    ],
+    [
+      0.521705,
+      0.258252,
+      0.258252
+    ],
+    [
+      0.160212,
+      0.059374,
+      0.059374
+    ],
+    [
+      0.102684,
+      0.034846,
+      0.034846
+    ],
+    [
+      0.193062,
+      0.073719,
+      0.073719
+    ],
+    [
+      0.28458,
+      0.167689,
+      0.167689
+    ],
+    [
+      0.802002,
+      0.516092,
+      0.516092
+    ],
+    [
+      1.542315,
+      0.609174,
+      0.609174
+    ],
+    [
+      0.393341,
+      0.25627,
+      0.25627
+    ],
+    [
+      0.177406,
+      0.075526,
+      0.075526
+    ],
+    [
+      0.090617,
+      0.027879,
+      0.027879
+    ],
+    [
+      0.094265,
+      0.029846,
+      0.029846
+    ],
+    [
+      0.341442,
+      0.173226,
+      0.173226
+    ],
+    [
+      7.498877,
+      5.879295,
+      5.879295
+    ],
+    [
+      0.199484,
+      0.088887,
+      0.088887
+    ],
+    [
+      0.738162,
+      0.419873,
+      0.419873
+    ],
+    [
+      9.010806,
+      8.049675,
+      8.049675
+    ],
+    [
+      6.637299,
+      5.934743,
+      5.934743
+    ],
+    [
+      0.160975,
+      0.049064,
+      0.049064
+    ],
+    [
+      1.603512,
+      0.588798,
+      0.588798
+    ],
+    [
+      0.1919,
+      0.074102,
+      0.074102
+    ],
+    [
+      0.080736,
+      0.022609,
+      0.022609
+    ],
+    [
+      0.138052,
+      0.043812,
+      0.043812
+    ],
+    [
+      0.089313,
+      0.019211,
+      0.019211
+    ],
+    [
+      0.07978,
+      0.020575,
+      0.020575
+    ],
+    [
+      0.18598,
+      0.074179,
+      0.074179
+    ],
+    [
+      0.381019,
+      0.128071,
+      0.128071
+    ],
+    [
+      0.089508,
+      0.018799,
+      0.018799
+    ],
+    [
+      0.132471,
+      0.021823,
+      0.021823
+    ],
+    [
+      0.079164,
+      0.022853,
+      0.022853
+    ],
+    [
+      0.070986,
+      0.016049,
+      0.016049
+    ],
+    [
+      0.143397,
+      0.040067,
+      0.040067
+    ],
+    [
+      0.093772,
+      0.022041,
+      0.022041
+    ],
+    [
+      0.089538,
+      0.029018,
+      0.029018
+    ],
+    [
+      0.086537,
+      0.030017,
+      0.030017
+    ],
+    [
+      0.128843,
+      0.051809,
+      0.051809
+    ],
+    [
+      0.14172,
+      0.048145,
+      0.048145
+    ],
+    [
+      0.096603,
+      0.030272,
+      0.030272
+    ],
+    [
+      0.085458,
+      0.025356,
+      0.025356
+    ],
+    [
+      0.200203,
+      0.04438,
+      0.04438
+    ],
+    [
+      0.089186,
+      0.025552,
+      0.025552
+    ],
+    [
+      0.173247,
+      0.079841,
+      0.079841
+    ],
+    [
+      0.137531,
+      0.05162,
+      0.05162
+    ],
+    [
+      0.108993,
+      0.049777,
+      0.049777
+    ],
+    [
+      0.161581,
+      0.048818,
+      0.048818
+    ],
+    [
+      0.081771,
+      0.026118,
+      0.026118
+    ],
+    [
+      0.081192,
+      0.030486,
+      0.030486
+    ],
+    [
+      0.147774,
+      0.051873,
+      0.051873
+    ],
+    [
+      0.099633,
+      0.024417,
+      0.024417
+    ],
+    [
+      0.192819,
+      0.078982,
+      0.078982
+    ],
+    [
+      0.134405,
+      0.048314,
+      0.048314
+    ],
+    [
+      0.576222,
+      0.169605,
+      0.169605
+    ],
+    [
+      0.445351,
+      0.168126,
+      0.168126
+    ],
+    [
+      0.26759,
+      0.097369,
+      0.097369
+    ],
+    [
+      0.46194,
+      0.186403,
+      0.186403
+    ],
+    [
+      0.389744,
+      0.178111,
+      0.178111
+    ],
+    [
+      0.630297,
+      0.303658,
+      0.303658
+    ],
+    [
+      0.336851,
+      0.136008,
+      0.136008
+    ],
+    [
+      0.280487,
+      0.110116,
+      0.110116
+    ],
+    [
+      0.394905,
+      0.164623,
+      0.164623
+    ]
+  ],
+  "query_tags": [
+    {
+      "id": "Q01",
+      "task": "count",
+      "filter": "term",
+      "freq": "hi"
+    },
+    {
+      "id": "Q02",
+      "task": "count",
+      "filter": "term",
+      "freq": "lo"
+    },
+    {
+      "id": "Q03",
+      "task": "count",
+      "filter": "and",
+      "freq": "hi"
+    },
+    {
+      "id": "Q04",
+      "task": "count",
+      "filter": "and",
+      "freq": "hi"
+    },
+    {
+      "id": "Q05",
+      "task": "count",
+      "filter": "and",
+      "freq": "lo"
+    },
+    {
+      "id": "Q06",
+      "task": "count",
+      "filter": "or",
+      "freq": "hi"
+    },
+    {
+      "id": "Q07",
+      "task": "count",
+      "filter": "or",
+      "freq": "hi"
+    },
+    {
+      "id": "Q08",
+      "task": "count",
+      "filter": "or",
+      "freq": "mid"
+    },
+    {
+      "id": "Q09",
+      "task": "count",
+      "filter": "or,minmatch",
+      "freq": "hi"
+    },
+    {
+      "id": "Q10",
+      "task": "count",
+      "filter": "phrase",
+      "freq": "mid"
+    },
+    {
+      "id": "Q11",
+      "task": "count",
+      "filter": "phrase",
+      "freq": "mid"
+    },
+    {
+      "id": "Q12",
+      "task": "count",
+      "filter": "phrase",
+      "freq": "lo"
+    },
+    {
+      "id": "Q13",
+      "task": "count",
+      "filter": "phrase,proximity",
+      "freq": "hi"
+    },
+    {
+      "id": "Q14",
+      "task": "count",
+      "filter": "phrase,or",
+      "freq": "hi"
+    },
+    {
+      "id": "Q15",
+      "task": "count",
+      "filter": "phrase,and",
+      "freq": "mid"
+    },
+    {
+      "id": "Q16",
+      "task": "count",
+      "filter": "regexp",
+      "freq": "hi"
+    },
+    {
+      "id": "Q17",
+      "task": "count",
+      "filter": "regexp",
+      "freq": "hi"
+    },
+    {
+      "id": "Q18",
+      "task": "count",
+      "filter": "regexp",
+      "freq": "mid"
+    },
+    {
+      "id": "Q19",
+      "task": "count",
+      "filter": "regexp",
+      "freq": "hi"
+    },
+    {
+      "id": "Q20",
+      "task": "count",
+      "filter": "prefix",
+      "freq": "mid"
+    },
+    {
+      "id": "Q21",
+      "task": "count",
+      "filter": "prefix",
+      "freq": "hi"
+    },
+    {
+      "id": "Q22",
+      "task": "count",
+      "filter": "fuzzy",
+      "freq": "mid"
+    },
+    {
+      "id": "Q23",
+      "task": "count",
+      "filter": "fuzzy",
+      "freq": "mid"
+    },
+    {
+      "id": "Q24",
+      "task": "count",
+      "filter": "fuzzy,prefix",
+      "freq": "mid"
+    },
+    {
+      "id": "Q25",
+      "task": "count",
+      "filter": "like",
+      "freq": "mid"
+    },
+    {
+      "id": "Q26",
+      "task": "count",
+      "filter": "like",
+      "freq": "hi"
+    },
+    {
+      "id": "Q27",
+      "task": "count",
+      "filter": "like",
+      "freq": "mid"
+    },
+    {
+      "id": "Q28",
+      "task": "count",
+      "filter": "and,negation",
+      "freq": "hi"
+    },
+    {
+      "id": "Q29",
+      "task": "count",
+      "filter": "or,negation",
+      "freq": "hi"
+    },
+    {
+      "id": "Q30",
+      "task": "count",
+      "filter": "term,window",
+      "freq": "hi"
+    },
+    {
+      "id": "Q31",
+      "task": "count",
+      "filter": "and,window",
+      "freq": "hi"
+    },
+    {
+      "id": "Q32",
+      "task": "count",
+      "filter": "or,window",
+      "freq": "mid"
+    },
+    {
+      "id": "Q33",
+      "task": "top_k",
+      "filter": "term",
+      "freq": "hi"
+    },
+    {
+      "id": "Q34",
+      "task": "top_k",
+      "filter": "term",
+      "freq": "mid"
+    },
+    {
+      "id": "Q35",
+      "task": "top_k",
+      "filter": "term",
+      "freq": "lo"
+    },
+    {
+      "id": "Q36",
+      "task": "top_k",
+      "filter": "and",
+      "freq": "hi"
+    },
+    {
+      "id": "Q37",
+      "task": "top_k",
+      "filter": "and",
+      "freq": "hi"
+    },
+    {
+      "id": "Q38",
+      "task": "top_k",
+      "filter": "and",
+      "freq": "lo"
+    },
+    {
+      "id": "Q39",
+      "task": "top_k",
+      "filter": "or",
+      "freq": "hi"
+    },
+    {
+      "id": "Q40",
+      "task": "top_k",
+      "filter": "or",
+      "freq": "hi"
+    },
+    {
+      "id": "Q41",
+      "task": "top_k",
+      "filter": "or",
+      "freq": "mid"
+    },
+    {
+      "id": "Q42",
+      "task": "top_k",
+      "filter": "or,minmatch",
+      "freq": "hi"
+    },
+    {
+      "id": "Q43",
+      "task": "top_k",
+      "filter": "phrase",
+      "freq": "mid"
+    },
+    {
+      "id": "Q44",
+      "task": "top_k",
+      "filter": "phrase",
+      "freq": "mid"
+    },
+    {
+      "id": "Q45",
+      "task": "top_k",
+      "filter": "phrase",
+      "freq": "lo"
+    },
+    {
+      "id": "Q46",
+      "task": "top_k",
+      "filter": "regexp",
+      "freq": "mid"
+    },
+    {
+      "id": "Q47",
+      "task": "top_k",
+      "filter": "prefix",
+      "freq": "hi"
+    },
+    {
+      "id": "Q48",
+      "task": "top_k",
+      "filter": "fuzzy",
+      "freq": "mid"
+    },
+    {
+      "id": "Q49",
+      "task": "top_k",
+      "filter": "fuzzy",
+      "freq": "mid"
+    },
+    {
+      "id": "Q50",
+      "task": "top_k",
+      "filter": "like",
+      "freq": "mid"
+    },
+    {
+      "id": "Q51",
+      "task": "top_k",
+      "filter": "phrase,or",
+      "freq": "hi"
+    },
+    {
+      "id": "Q52",
+      "task": "top_k",
+      "filter": "and,negation",
+      "freq": "hi"
+    },
+    {
+      "id": "Q53",
+      "task": "top_k",
+      "filter": "and,window",
+      "freq": "hi"
+    },
+    {
+      "id": "Q54",
+      "task": "group_by",
+      "filter": "or",
+      "freq": "hi"
+    },
+    {
+      "id": "Q55",
+      "task": "group_by",
+      "filter": "term",
+      "freq": "hi"
+    },
+    {
+      "id": "Q56",
+      "task": "group_by",
+      "filter": "and",
+      "freq": "hi"
+    },
+    {
+      "id": "Q57",
+      "task": "group_by",
+      "filter": "or",
+      "freq": "hi"
+    },
+    {
+      "id": "Q58",
+      "task": "group_by",
+      "filter": "regexp",
+      "freq": "hi"
+    },
+    {
+      "id": "Q59",
+      "task": "group_by",
+      "filter": "fuzzy",
+      "freq": "mid"
+    },
+    {
+      "id": "Q60",
+      "task": "group_by",
+      "filter": "or",
+      "freq": "hi"
+    },
+    {
+      "id": "Q61",
+      "task": "group_by",
+      "filter": "term",
+      "freq": "hi"
+    },
+    {
+      "id": "Q62",
+      "task": "group_by",
+      "filter": "and",
+      "freq": "hi"
+    },
+    {
+      "id": "Q63",
+      "task": "group_by",
+      "filter": "phrase",
+      "freq": "mid"
+    },
+    {
+      "id": "Q64",
+      "task": "group_by",
+      "filter": "or",
+      "freq": "hi"
+    },
+    {
+      "id": "Q65",
+      "task": "group_by",
+      "filter": "term",
+      "freq": "hi"
+    },
+    {
+      "id": "Q66",
+      "task": "group_by",
+      "filter": "and",
+      "freq": "hi"
+    },
+    {
+      "id": "Q67",
+      "task": "group_by",
+      "filter": "or",
+      "freq": "hi"
+    },
+    {
+      "id": "Q68",
+      "task": "recent",
+      "filter": "and,window",
+      "freq": "hi"
+    },
+    {
+      "id": "Q69",
+      "task": "recent",
+      "filter": "or,window",
+      "freq": "hi"
+    },
+    {
+      "id": "Q70",
+      "task": "recent",
+      "filter": "term,window",
+      "freq": "hi"
+    },
+    {
+      "id": "Q71",
+      "task": "recent",
+      "filter": "phrase,window",
+      "freq": "mid"
+    },
+    {
+      "id": "Q72",
+      "task": "recent",
+      "filter": "and,window",
+      "freq": "hi"
+    },
+    {
+      "id": "Q73",
+      "task": "recent",
+      "filter": "window",
+      "freq": ""
+    },
+    {
+      "id": "Q74",
+      "task": "recent",
+      "filter": "regexp,window",
+      "freq": "hi"
+    },
+    {
+      "id": "Q75",
+      "task": "recent",
+      "filter": "or,window",
+      "freq": "mid"
+    },
+    {
+      "id": "Q76",
+      "task": "recent",
+      "filter": "and,window",
+      "freq": "hi"
+    },
+    {
+      "id": "Q77",
+      "task": "recent",
+      "filter": "or,window",
+      "freq": "hi"
+    },
+    {
+      "id": "Q78",
+      "task": "recent",
+      "filter": "term,window",
+      "freq": "hi"
+    },
+    {
+      "id": "Q79",
+      "task": "recent",
+      "filter": "phrase,window",
+      "freq": "mid"
+    },
+    {
+      "id": "Q80",
+      "task": "recent",
+      "filter": "and,window",
+      "freq": "hi"
+    },
+    {
+      "id": "Q81",
+      "task": "recent",
+      "filter": "window",
+      "freq": ""
+    },
+    {
+      "id": "Q82",
+      "task": "recent",
+      "filter": "regexp,window",
+      "freq": "hi"
+    },
+    {
+      "id": "Q83",
+      "task": "recent",
+      "filter": "or,window",
+      "freq": "mid"
+    },
+    {
+      "id": "Q84",
+      "task": "join",
+      "filter": "term",
+      "freq": "hi"
+    },
+    {
+      "id": "Q85",
+      "task": "join",
+      "filter": "or",
+      "freq": "hi"
+    },
+    {
+      "id": "Q86",
+      "task": "join",
+      "filter": "phrase",
+      "freq": "mid"
+    },
+    {
+      "id": "Q87",
+      "task": "join",
+      "filter": "regexp",
+      "freq": "hi"
+    },
+    {
+      "id": "Q88",
+      "task": "join",
+      "filter": "and",
+      "freq": "hi"
+    },
+    {
+      "id": "Q89",
+      "task": "join",
+      "filter": "or",
+      "freq": "mid"
+    },
+    {
+      "id": "Q90",
+      "task": "join",
+      "filter": "and",
+      "freq": "hi"
+    },
+    {
+      "id": "Q91",
+      "task": "join",
+      "filter": "term",
+      "freq": "hi"
+    },
+    {
+      "id": "Q92",
+      "task": "join",
+      "filter": "prefix",
+      "freq": "hi"
+    }
+  ]
+}

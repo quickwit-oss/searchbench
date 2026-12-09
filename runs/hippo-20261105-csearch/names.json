@@ -1,0 +1,8 @@
+{
+  "otel_logs_1b/DuckDB-Parquet (d1b-s3-sorted)": "DuckDB 2.0 \u00b7 S3 \u00b7 sorted copy",
+  "otel_logs_1b/Datadog BYOC (s3-cloudprem0136-ingestapi-c30-64s-public)": "Datadog BYOC 0.1.36 \u00b7 S3 \u00b7 ingest API \u00b7 64 splits \u00b7 public bench",
+  "otel_logs_1b/ClickHouse (s3-cap1p7g-61p-public)": "ClickHouse \u00b7 S3 \u00b7 1.7 GiB cap \u00b7 61 parts \u00b7 public bench",
+  "otel_logs_1b/OpenSearch (s3-16x1-leandesc-median3)": "OpenSearch 3.8 \u00b7 S3 \u00b7 searchable snapshot \u00b7 16 shards \u00b7 public bench",
+  "otel_logs_1b/Loki (3.7.9-m8gd4-1b-s3-frame-prefilter-on-c16-600s-20261119)": "Loki 3.7.9 \u00b7 S3 \u00b7 prefilter on \u00b7 c16 \u00b7 600 s cap",
+  "otel_logs_1b/csearch (sbx3-s3)": "csearch SBX3 \u00b7 S3 \u00b7 pure C"
+}
