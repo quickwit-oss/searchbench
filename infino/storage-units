@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Count the table's data files, the units a query opens: listed from the table's storage (an
+# object-store prefix or the local directory), not from a cache.
+set -euo pipefail
+uri="${INFINO_URI:-$(cd "$(dirname "$0")" && pwd)/.data/db}"
+case "$uri" in
+    s3://*) n=$(aws s3 ls --recursive "${uri%/}/" | awk '$4 ~ /\/data\/[^\/]+\.parquet$/' | wc -l) ;;
+    *) n=$(find "$uri" -path '*/data/*.parquet' -type f | wc -l) ;;
+esac
+jq -cn --argjson n "$n" '{count: $n, unit: "files"}'

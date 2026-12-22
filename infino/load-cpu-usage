@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# CPU of the Infino worker during ./load: the worker appends and optimizes the table. Same reading as ./cpu-usage.
+exec "$(dirname "$0")/cpu-usage"

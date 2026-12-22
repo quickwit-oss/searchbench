@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Build the adapter binary (worker/) against the published infino crate, at the release
+# worker/Cargo.lock pins.
+set -euo pipefail
+HERE="$(cd "$(dirname "$0")" && pwd)"
+command -v cargo >/dev/null || { echo "cargo not on PATH (https://rustup.rs)" >&2; exit 1; }
+cd "$HERE/worker"
+# The toolchain worker/rust-toolchain.toml pins (newer rustup does not install it on first use).
+command -v rustup >/dev/null && rustup toolchain install >/dev/null
+cargo build --release --locked
+version="$(grep -A1 '^name = "infino"$' Cargo.lock | sed -n 's/^version = "\(.*\)"$/\1/p')"
+echo "v${version}" > target/infino-build.txt
+"$HERE/run" version
+# A local table is rebuilt by ./load; drop a stale one so --index starts clean.
+if [[ -z "${INFINO_URI:-}" ]]; then rm -rf "$HERE/.data"; fi

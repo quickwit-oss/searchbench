@@ -1,0 +1,4 @@
+[toolchain]
+# The toolchain infino builds with (its rust-toolchain.toml).
+channel = "1.95.0"
+profile = "minimal"

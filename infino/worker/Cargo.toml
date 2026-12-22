@@ -1,0 +1,29 @@
+[package]
+name = "infino-searchbench"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "SearchBench adapter for Infino: worker, loader and query client in one binary."
+license = "Apache-2.0"
+
+[[bin]]
+name = "infino-searchbench"
+path = "src/main.rs"
+
+[dependencies]
+# The published crate, at the release Cargo.lock pins.
+infino = { version = "1.2.1", features = ["metering"] }
+arrow-cast = "58"
+arrow-select = "58"
+parquet = { version = "58", default-features = false, features = ["arrow", "snap", "zstd", "lz4", "flate2", "brotli"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Infino's own release tuning (its crate and its Python wheel build this way), so the
+# benchmark runs the code a release ships: thin LTO, one codegen unit. Line tables are
+# kept for profiling on the box.
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+debug = 1

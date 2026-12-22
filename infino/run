@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Run the adapter binary (built by ./install) with one of its commands.
+set -euo pipefail
+HERE="$(cd "$(dirname "$0")" && pwd)"
+export INFINO_ADAPTER_DIR="$HERE"
+if [[ -z "${INFINO_BUILD:-}" && -f "$HERE/worker/target/infino-build.txt" ]]; then
+    INFINO_BUILD="$(cat "$HERE/worker/target/infino-build.txt")"; export INFINO_BUILD
+fi
+exec "${INFINO_BIN:-$HERE/worker/target/release/infino-searchbench}" "$@"

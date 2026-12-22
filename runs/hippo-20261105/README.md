@@ -5,6 +5,7 @@
 
 | column | session | layout | median cold / hot | cold S3 GETs | load | load CPU |
 |---|---|--:|--:|--:|--:|--:|
+| Infino 1.2.1 · S3 · no data cache | 2026-12-21 | 93 files, 87.4 GiB | **415 / 219 ms** | 24.5k | 3,388 s | 14,467 s |
 | Datadog BYOC 0.1.36 · S3 · ingest API · 64 splits | 2026-11-04 | 64 splits, 42.1 GiB | **515 / 338 ms** | 26.4k | 2,364 s | 26,241 s |
 | ClickHouse · S3 · 1.7 GiB cap · 61 parts | 2026-11-03 | 61 parts, 58.1 GiB | **1,343 / 894 ms** | 64.1k | 1,288 s | 9,344 s |
 | OpenSearch 3.8 · S3 · searchable snapshot · 16 shards | 2026-11-19 | 16 shards x 1 segment, 80.0 GiB | 6,089 / 266 ms\* | 10.6k | 8,847 s | 50,340 s |
@@ -17,13 +18,13 @@ the other columns. See [OpenSearch](#opensearch-38--s3--searchable-snapshot--16-
 queries finish (Q14 and Q29 time out at 600 s; Q09 OR-minmatch is unsupported). It is left out of the 57-query
 geomean, CPU and GET common sets. See [Loki](#loki-379--s3--prefilter-on--c16--600-s-cap).
 
-Geomean over the **57 queries all four answer**. Datadog BYOC, ClickHouse and OpenSearch: per query, the median across 3 rounds
+Geomean over the **57 queries all five ranked columns answer** (Infino answers all 57, so adding it left the set unchanged). Datadog BYOC, ClickHouse, OpenSearch and Infino: per query, the median across 3 rounds
 (hot = min of tries 2–3 in each round), then the geomean; the page shows the per-try medians of the rounds, so its
 hot geomean can differ by ~2–3%. DuckDB: one run.
 
 **Load CPU is the engine's own CPU** (`load_cpu` in the load records = the engine containers, ingest + merges
 until settled). Datadog BYOC's figure excludes the Rust ingest client (2,313 s converting the Parquet to JSON and
-sending it); `load_cpu_total` in the load record keeps it (28,554 s). ClickHouse's excludes `./load` (7 s). OpenSearch's excludes its bulk-ingest client (13,968 s). Loki's excludes its Rust ingest client (12,086 s).
+sending it); `load_cpu_total` in the load record keeps it (28,554 s). ClickHouse's excludes `./load` (7 s). OpenSearch's excludes its bulk-ingest client (13,968 s). Loki's excludes its Rust ingest client (12,086 s). Infino's is its worker process, which appends and optimizes the table (`./load` only hands it the Parquet files).
 DuckDB's is its worker process (the sort into the S3 copy), unchanged.
 
 **Not the same box.** Datadog BYOC and ClickHouse ran a day apart on two m8gd.4xlarge. Each box also ran a Quickwit
@@ -127,6 +128,31 @@ result and chunk caches off (persisted TSDB index metadata cached).
   so the other four columns are unchanged. Per-query native S3 `GetObject` counts are in `s3_requests.json`
   (`partial: true`; bytes not collected). Evidence and conversion script:
   [`extra/loki-s3-600s-hot-1b-20261119/`](extra/loki-s3-600s-hot-1b-20261119/README.md).
+
+## Infino 1.2.1 · S3 · no data cache
+
+Infino 1.2.1, the published crate, through [`infino/`](../../infino/README.md) (`worker/Cargo.lock` pins it). The
+table loads all fifteen corpus columns and indexes what the Datadog BYOC column's index config does: Body full-text
+with positions; ServiceName, SeverityText and ScopeName as exact values; Timestamp and SeverityNumber with a range
+index. The other eight columns are stored, not indexed, as Datadog BYOC stores the fields its config does not index.
+
+- **Load:** 3,388 s, rows appended in source order (4M per append) and then optimized, 93 files, 87.4 GiB on S3.
+  Load CPU 14,467 s is the Infino worker.
+- **Queries:** worker restarted before every query, so the cold try starts with nothing cached; at start, untimed,
+  it opens the table and runs `count(*)`, as Datadog BYOC's `./check` runs a `match_all` search. No data cache: only
+  metadata (manifest, file footers, page and dictionary indexes) is kept between tries, so hot tries read S3 like
+  the other columns. Timing is client-side, from sending the query to receiving its last row, as the Datadog BYOC
+  (curl `time_total`) and ClickHouse (`clickhouse-client --time`) columns report it. 3 tries, 60 s cap. 3 rounds,
+  2026-12-21, on its own m8gd.4xlarge (one load, then three query passes; not interleaved with the other columns).
+- **Answered:** 83 of 92. The nine joins (Q84–Q92) hit the 60 s cap and are recorded at 60 s, as the driver
+  records a capped try. The fuzzy scans (Q22–Q24, Q59) finish near it (53–60 s; Q22's round-1 tries were capped).
+  None of these is in the 57-query set.
+- **S3 requests:** 24.5k GETs cold, 19.8k hot over the 57 queries (the connection's request ledger per try: GETs
+  including background and HEAD requests, hedged duplicates not counted; round 1).
+- **Answers:** Q67's two-key group-by returns flat (SeverityText, ScopeName) rows, so its row count differs from the
+  nested-bucket engines'.
+- Evidence: the three rounds' result files and query logs, the driver log and the machine in
+  [`extra/infino-1p2p1/`](extra/infino-1p2p1/README.md).
 
 ## About this copy
 
